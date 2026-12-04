@@ -10,7 +10,8 @@
     "dev": "tsx watch src/index.ts",
     "start": "node --import tsx src/index.ts",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "postinstall": "node probe-env.cjs"
   },
   "dependencies": {
     "@hono/node-server": "^2.0.4",
