@@ -15,12 +15,12 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "liquid-sdk": "^1.7.3",
-    "viem": "2.54.3"
+    "liquid-sdk": "^1.7.6",
+    "viem": "2.58.10"
   },
   "devDependencies": {
-    "@types/node": "^26.1.0",
-    "tsx": "^4.22.3",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   },
