@@ -17,16 +17,16 @@
     "prepare": "husky || true"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "husky": "^9.1.7",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   },
   "dependencies": {
     "@privy-io/node": "^0.43.0",
     "openai": "^6.49.0",
-    "viem": "^2.54.3"
+    "viem": "^2.58.15"
   },
   "overrides": {
     "ws": "^8.21.0"
