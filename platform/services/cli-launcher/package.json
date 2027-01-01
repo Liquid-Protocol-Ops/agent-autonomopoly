@@ -16,11 +16,11 @@
   },
   "dependencies": {
     "liquid-sdk": "^1.7.6",
-    "viem": "2.58.10"
+    "viem": "2.58.15"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "tsx": "^4.23.15",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^4.1.9"
   },
